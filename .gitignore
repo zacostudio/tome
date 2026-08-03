@@ -1,0 +1,4 @@
+# Build artifact staging dirs — populated by app/scripts/build-release.sh,
+# delivered via GitHub Releases assets, never committed (~100MB binaries).
+macos/
+windows/
