@@ -78,7 +78,7 @@
 ### Security & Privacy
 
 - **Local-first** — all data stored on your machine
-- **Encrypted vaults** (AES-256)
+- **Encrypted local databases** (SQLCipher, AES-256)
 - No telemetry, no cloud sync required
 
 ### Additional Features
