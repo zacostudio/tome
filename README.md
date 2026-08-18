@@ -97,7 +97,7 @@
 | Windows | `.msi` / `.exe` |
 | Linux | `.AppImage` / `.deb` |
 
-Download from the [Releases](https://github.com/niceplugin/tome/releases) page.
+Download from the [Releases](https://github.com/zacostudio/tome/releases) page.
 
 ## License
 
