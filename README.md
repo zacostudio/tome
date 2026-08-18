@@ -19,6 +19,23 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshot-notes.png" width="100%" alt="Tome note workspace" /><br />
+  <em>Notes &mdash; project and shared notes in one list, with a keyboard-driven start screen</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-claude-code.png" width="100%" alt="Claude Code session inside Tome" /><br />
+  <em>Claude Code &mdash; agent sessions run inside the workspace and are switched from the sidebar</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-terminal.png" width="100%" alt="Claude Code and the built-in terminal side by side" /><br />
+  <em>Split layout &mdash; a Claude Code session and the built-in terminal side by side in one window</em>
+</p>
+
 ## Key Features
 
 ### Editor

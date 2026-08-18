@@ -19,6 +19,23 @@
 
 ---
 
+## 스크린샷
+
+<p align="center">
+  <img src="assets/screenshot-notes.png" width="100%" alt="Tome 노트 워크스페이스" /><br />
+  <em>노트 &mdash; 프로젝트 노트와 공유 노트를 한 목록에서, 단축키 중심의 시작 화면</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-claude-code.png" width="100%" alt="Tome 안에서 실행 중인 Claude Code 세션" /><br />
+  <em>Claude Code &mdash; 에이전트 세션이 워크스페이스 안에서 실행되고 사이드바에서 전환</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-terminal.png" width="100%" alt="Claude Code 와 내장 터미널을 나란히 배치한 화면" /><br />
+  <em>분할 레이아웃 &mdash; Claude Code 세션과 내장 터미널을 한 창에 나란히</em>
+</p>
+
 ## 주요 기능
 
 ### 에디터

@@ -19,6 +19,23 @@
 
 ---
 
+## スクリーンショット
+
+<p align="center">
+  <img src="assets/screenshot-notes.png" width="100%" alt="Tome のノートワークスペース" /><br />
+  <em>ノート &mdash; プロジェクトノートと共有ノートを一つのリストで、ショートカット中心のスタート画面</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-claude-code.png" width="100%" alt="Tome 内で実行中の Claude Code セッション" /><br />
+  <em>Claude Code &mdash; エージェントセッションをワークスペース内で実行し、サイドバーで切り替え</em>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-terminal.png" width="100%" alt="Claude Code と内蔵ターミナルを並べた画面" /><br />
+  <em>分割レイアウト &mdash; Claude Code セッションと内蔵ターミナルを一つのウィンドウに並べて表示</em>
+</p>
+
 ## 主な機能
 
 ### エディタ
