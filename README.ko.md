@@ -97,9 +97,8 @@
 
 | 플랫폼 | 형식 |
 |--------|------|
-| macOS | `.dmg` |
-| Windows | `.msi` / `.exe` |
-| Linux | `.AppImage` / `.deb` |
+| macOS (Apple Silicon) | `.dmg` |
+| Windows (x64) | `.exe` |
 
 [릴리스](https://github.com/zacostudio/tome/releases) 페이지에서 다운로드하세요.
 

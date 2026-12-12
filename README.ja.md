@@ -97,9 +97,8 @@
 
 | プラットフォーム | フォーマット |
 |-----------------|-------------|
-| macOS | `.dmg` |
-| Windows | `.msi` / `.exe` |
-| Linux | `.AppImage` / `.deb` |
+| macOS (Apple Silicon) | `.dmg` |
+| Windows (x64) | `.exe` |
 
 [リリース](https://github.com/zacostudio/tome/releases)ページからダウンロードしてください。
 

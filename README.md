@@ -97,9 +97,8 @@ A step-by-step guide to every feature, with screenshots: **[User Manual](docs/ma
 
 | Platform | Format |
 |----------|--------|
-| macOS | `.dmg` |
-| Windows | `.msi` / `.exe` |
-| Linux | `.AppImage` / `.deb` |
+| macOS (Apple Silicon) | `.dmg` |
+| Windows (x64) | `.exe` |
 
 Download from the [Releases](https://github.com/zacostudio/tome/releases) page.
 
