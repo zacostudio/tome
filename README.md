@@ -89,6 +89,10 @@
 - **Auto-updater** with delta updates
 - **Internationalization** — English, Korean, Japanese
 
+## User Manual
+
+A step-by-step guide to every feature, with screenshots: **[User Manual](docs/manual/en/README.md)**. Also in [한국어](docs/manual/ko/README.md) and [日本語](docs/manual/ja/README.md).
+
 ## Supported Platforms
 
 | Platform | Format |

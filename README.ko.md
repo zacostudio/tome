@@ -89,6 +89,10 @@
 - 델타 업데이트를 지원하는 **자동 업데이터**
 - **다국어 지원** — 한국어, 영어, 일본어
 
+## 사용 설명서
+
+기능별 사용법을 화면과 함께 설명합니다: **[사용 설명서](docs/manual/ko/README.md)**. [English](docs/manual/en/README.md), [日本語](docs/manual/ja/README.md) 도 있습니다.
+
 ## 지원 플랫폼
 
 | 플랫폼 | 형식 |
